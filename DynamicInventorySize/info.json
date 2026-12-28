@@ -1,10 +1,10 @@
 {
     "name": "DynamicInventorySize",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "title": "DynamicInventorySize",
     "author": "maninthem1ddle",
     "contact": "https://github.com/iliakalygin/FactorioMod-DynamicInventorySize",
     "homepage": "https://mods.factorio.com/mod/DynamicInventorySize",
-    "factorio_version": "2.0",
-    "dependencies": ["base >= 2.0"]
+    "factorio_version": "2.1",
+    "dependencies": ["base >= 2.1"]
   }
