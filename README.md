@@ -1,6 +1,6 @@
 # Factorio Dynamic Inventory Size Mod
 
-- Current Version: 2.0.0
+- Current Version: 2.0.1
 - https://mods.factorio.com/mod/DynamicInventorySize
 
 ## Features
